@@ -1,0 +1,1 @@
+fun getFruits(): List<String> = listOf("Apple", "Banana", "Orange")
